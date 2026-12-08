@@ -6,6 +6,8 @@
 Trois démonstrateurs techniques (POC) accompagnant l'offre d'Oppdrag.tech pour
 l'appel d'offres PNUD UNDP-MDG-00895 / PRC0196300 (section 7 du mémoire technique).
 
+> **Statut.** Démonstrateurs de pré-ingénierie réalisés dans le cadre d'une candidature ; ils ne constituent pas une référence de marché attribué ni un système déployé en production.
+>
 > **Neutralité.** Ces démonstrateurs sont des **illustrations méthodologiques**
 > réalisées avec des logiciels libres et des données publiques ou fictives.
 > Ils ne préfigurent pas le futur SIRE et n'engagent aucun choix technologique :
@@ -145,3 +147,9 @@ Les données tierces restent soumises à leurs propres conditions (tableau ci-de
 - **Non vérifié ici** (pas de Docker ni d'accès aux sites de données dans l'environnement de
   développement) : démarrage des conteneurs GeoServer, PostGIS et FROST, téléchargements réels,
   validation XSD du WaterML. À faire lors du premier lancement sur le poste.
+
+## Reproductibilité
+
+Pour reproduire une expérience, consigner le SHA du commit, la version de Python, les versions des images Docker le cas échéant, les sources et dates des données, ainsi que les commandes exécutées. Les résultats sur jeux synthétiques ne sont pas des résultats de validation sur le système cible.
+
+[Profil Oppdrag.tech](https://github.com/ForOppdrag) · [Site officiel](https://oppdrag.tech/)
