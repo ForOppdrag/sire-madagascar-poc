@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and identify the exact commit used."
+title: "SIRE Madagascar — Démonstrateurs de pré-ingénierie"
+type: software
+authors:
+  - name: "Oppdrag.tech"
+abstract: "Methodological prototypes for environmental data interoperability, data quality diagnostics and hydrometeorological time series. Not a deployed system."
+repository-code: "https://github.com/ForOppdrag/sire-madagascar-poc"
+url: "https://oppdrag.tech/"
+license: EUPL-1.2
